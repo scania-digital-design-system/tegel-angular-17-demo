@@ -17,9 +17,7 @@
     <tds-slider
           min="0"
           max="100"
-          [tooltip]="showTooltipSimple"
-          (mouseenter)="setShowTooltipSimple(true)"
-          (mouseleave)="setShowTooltipSimple(false)"
+          tooltipMode="hover"
     ></tds-slider>
 </section>
 
@@ -30,9 +28,7 @@
           max="100"
           show-tick-numbers
           ticks="4"
-          (tdsInput)="setShowTooltipControls(true)"
-          [tooltip]="showTooltipControls"
-          (mouseleave)="setShowTooltipControls(false)"
+          tooltipMode="press"
           controls
     ></tds-slider>
 </section>
@@ -82,4 +78,36 @@
           controls
           disabled
     ></tds-slider>
+</section>
+
+<section id="reverse-slider-tooltip">
+  <h3 class="tds-headline-03 tds-u-pb1">Reverse Slider</h3>
+    <tds-slider
+          type="reverse"
+          min="0"
+          max="100"
+          controls
+          show-tick-numbers
+          ticks="3"
+          value="33"
+          tooltipMode="always"
+    ></tds-slider>
+</section>
+
+
+<section id="reverse-slider-tooltip">
+  <h3 class="tds-headline-03 tds-u-pb1">Range Slider</h3>
+    <tds-slider
+          type="range"      
+          min="0"
+          max="200"
+          ticks="5"
+          [leftValue]="leftValue"
+          [rightValue]="rightValue"
+          tooltipMode="hover"
+          input
+          (tdsInput)="onTdsInputRange($event)"
+    ></tds-slider>
+        <p>Note: Instead of a single value, with this slider you can select a range, that right now goes from {{leftValue}} to {{rightValue}}. Drag either of the thumbs to see how this range changes.</p>
+
 </section>
