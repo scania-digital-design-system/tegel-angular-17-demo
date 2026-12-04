@@ -83,7 +83,7 @@ import exampleData from "./exampleData.json";
             cell-key="mileage"
             text-align="right"
           ></tds-body-cell>
-          <div class="tds-u-flex" slot="expand-row">
+          <div slot="expand-row">
             <p>The M-series is in stock!</p>
             <tds-button
               onclick="alert('Your order has been placed!');"
