@@ -92,6 +92,14 @@ const routes = [
     loadComponent: () => import("@components/slider/slider.component"),
   },
   {
+    path: "web-components/side-panel-dialog",
+    loadComponent: () => import("@components/side-panel-dialog/side-panel-dialog.component"),
+  },
+  {
+    path: "web-components/side-panel-aside",
+    loadComponent: () => import("@components/side-panel-aside/side-panel-aside.component"),
+  },
+  {
     path: "web-components/spinner",
     loadComponent: () => import("@components/spinner/spinner.component"),
   },
