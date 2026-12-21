@@ -37,7 +37,7 @@
     "@angular/compiler-cli": "^22.3.4",
     "@types/node": "^26.6.12",
     "istanbul-lib-instrument": "^6.0.3",
-    "jsdom": "^30.1.3",
+    "jsdom": "^31.0.1",
     "typescript": "~6.0.3",
     "vitest": "^5.1.2"
   },
